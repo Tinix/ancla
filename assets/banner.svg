@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="40" y1="30" x2="216" y2="226">
+      <stop offset="0" stop-color="#5B9BFF"/>
+      <stop offset="1" stop-color="#8A63D2"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B9BFF"/>
+      <stop offset="1" stop-color="#8A63D2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5B9BFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#5B9BFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#0F1218"/>
+  <circle cx="290" cy="320" r="270" fill="url(#glow)"/>
+  <g transform="translate(130 160) scale(1.25)">
+    <circle cx="128" cy="128" r="124" fill="#151922"/>
+    <circle cx="128" cy="128" r="116" fill="none" stroke="url(#g)" stroke-width="6"/>
+  <g fill="none" stroke="url(#g)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="58" r="15"/>
+    <path d="M128 73 V200"/>
+    <path d="M90 100 H166"/>
+    <path d="M62 150 C66 186 94 202 128 202 C162 202 190 186 194 150"/>
+  </g>
+  <g fill="url(#g)">
+    <path d="M58 124 L42 160 L80 154 Z"/>
+    <path d="M198 124 L214 160 L176 154 Z"/>
+  </g>
+  </g>
+  <text x="560" y="250" font-family="Inter Display, Inter, sans-serif" font-weight="800" font-size="120" fill="#F2F5FB" letter-spacing="-2">Ancla</text>
+  <text x="564" y="304" font-family="Inter, sans-serif" font-weight="500" font-size="32" fill="#9AA6BD">Pin files per project. Jump instantly.</text>
+  <rect x="564" y="344" width="560" height="150" rx="14" fill="#151922" stroke="#252B38"/>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="26">
+    <text x="592" y="392"><tspan fill="#5B9BFF">C-c a a</tspan><tspan fill="#6B7590" x="760">ancla-add</tspan></text>
+    <text x="592" y="432"><tspan fill="#7A80E6">C-c a 1</tspan><tspan fill="#6B7590" x="760">ancla-jump-1</tspan></text>
+    <text x="592" y="472"><tspan fill="#8A63D2">C-c a m</tspan><tspan fill="#6B7590" x="760">ancla-menu</tspan></text>
+  </g>
+  <text x="564" y="548" font-family="Inter, sans-serif" font-weight="600" font-size="22" fill="url(#t)" letter-spacing="3">HARPOON-STYLE NAVIGATION FOR EMACS</text>
+</svg>

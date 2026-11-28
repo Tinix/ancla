@@ -1,4 +1,6 @@
-# Ancla ⚓
+<p align="center"><img src="assets/logo.svg" width="160" alt="Ancla logo"></p>
+
+<h1 align="center">Ancla</h1>
 
 **Pin files per project and jump to them instantly.** Harpoon-style navigation for Emacs.
 
