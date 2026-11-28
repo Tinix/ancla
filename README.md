@@ -6,7 +6,7 @@
 
 *Ancla* means "anchor" in Spanish. You anchor the 3 or 4 files you're actually working on, then jump between them with a single key, without fuzzy-finding or juggling buffer lists.
 
-<p align="center"><img src="assets/menu.svg" width="760" alt="The Ancla menu: pinned files of the project, one per line"></p>
+<p align="center"><img src="assets/menu.svg" width="760" alt="Ancla key bindings under SPC a"></p>
 
 ## Features
 
