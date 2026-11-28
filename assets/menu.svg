@@ -10,13 +10,13 @@
   </g>
   <g xml:space="preserve">
     <text x="52" y="58"><tspan fill="#c678dd">defmodule</tspan><tspan fill="#e5c07b"> Blog.Posts</tspan><tspan fill="#c678dd"> do</tspan></text>
-    <text x="52" y="78"><tspan fill="#c678dd">  alias</tspan><tspan fill="#e5c07b"> Blog.</tspan><tspan fill="#e5c07b">{Repo, Post}</tspan></text>
+    <text x="69" y="78"><tspan fill="#c678dd">alias</tspan><tspan fill="#e5c07b"> Blog.</tspan><tspan fill="#e5c07b">{Repo, Post}</tspan></text>
     <text x="52" y="98"> </text>
-    <text x="52" y="118"><tspan fill="#c678dd">  def</tspan><tspan fill="#61afef"> list_posts</tspan><tspan fill="#abb2bf">(opts \\ [])</tspan><tspan fill="#c678dd"> do</tspan></text>
-    <text x="52" y="138"><tspan fill="#e5c07b">    Post</tspan></text>
-    <text x="52" y="158"><tspan fill="#abb2bf">    |&gt; </tspan><tspan fill="#e5c07b">Post</tspan><tspan fill="#abb2bf">.published()</tspan></text>
-    <text x="52" y="178"><tspan fill="#abb2bf">    |&gt; </tspan><tspan fill="#e5c07b">Repo</tspan><tspan fill="#abb2bf">.all(opts)</tspan></text>
-    <text x="52" y="198"><tspan fill="#c678dd">  end</tspan></text>
+    <text x="69" y="118"><tspan fill="#c678dd">def</tspan><tspan fill="#61afef"> list_posts</tspan><tspan fill="#abb2bf">(opts \\ [])</tspan><tspan fill="#c678dd"> do</tspan></text>
+    <text x="86" y="138"><tspan fill="#e5c07b">Post</tspan></text>
+    <text x="86" y="158"><tspan fill="#abb2bf">|&gt; </tspan><tspan fill="#e5c07b">Post</tspan><tspan fill="#abb2bf">.published()</tspan></text>
+    <text x="86" y="178"><tspan fill="#abb2bf">|&gt; </tspan><tspan fill="#e5c07b">Repo</tspan><tspan fill="#abb2bf">.all(opts)</tspan></text>
+    <text x="69" y="198"><tspan fill="#c678dd">end</tspan></text>
   </g>
   <rect y="214" width="880" height="24" fill="#2c313a"/>
   <text x="12" y="231" fill="#9da5b4" xml:space="preserve"><tspan fill="#98c379"> N </tspan>  posts.ex     Elixir        Git:main            4:3</text>
