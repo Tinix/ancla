@@ -100,7 +100,7 @@ KEY is a project root or \"global\".  PINS is a list of (FILE . POINT).")
 (defun ancla--key ()
   "Return the key of the current pin list."
   (or (and ancla-per-project
-           (when-let ((pr (project-current)))
+           (when-let* ((pr (project-current)))
              (expand-file-name (project-root pr))))
       "global"))
 
@@ -149,7 +149,7 @@ KEY is a project root or \"global\".  PINS is a list of (FILE . POINT).")
                    (user-error "Ancla: this buffer is not visiting a file")))
          (key (ancla--key))
          (pins (ancla--pins key)))
-    (if-let ((pos (cl-position file pins :key #'car :test #'equal)))
+    (if-let* ((pos (cl-position file pins :key #'car :test #'equal)))
         (message "Ancla: already pinned at slot %d" (1+ pos))
       (ancla--set-pins key (append pins (list (cons file (point)))))
       (message "Ancla %d → %s" (1+ (length pins))
