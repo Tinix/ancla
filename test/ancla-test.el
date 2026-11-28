@@ -27,7 +27,7 @@ Binds `files' to their names."
      (unwind-protect
          (progn ,@body)
        (dolist (f files)
-         (when-let ((b (find-buffer-visiting f)))
+         (when-let* ((b (find-buffer-visiting f)))
            (with-current-buffer b (set-buffer-modified-p nil))
            (kill-buffer b)))
        (delete-directory dir t))))
