@@ -18,12 +18,18 @@
 
 ## Installation
 
+Ancla is designed around a `SPC` leader key (Evil). Install it with your package manager of choice and bind `ancla-command-map` to `SPC a`.
+
 ### use-package + vc (Emacs 30+)
 
 ```elisp
 (use-package ancla
   :vc (:url "https://github.com/tinix/ancla" :rev :newest)
-  :bind-keymap ("C-c a" . ancla-command-map))
+  :after evil
+  :demand t
+  :config
+  (evil-set-leader 'normal (kbd "SPC"))
+  (evil-define-key 'normal 'global (kbd "<leader>a") 'ancla-command-map))
 ```
 
 ### straight.el
@@ -31,7 +37,11 @@
 ```elisp
 (use-package ancla
   :straight (:host github :repo "tinix/ancla")
-  :bind-keymap ("C-c a" . ancla-command-map))
+  :after evil
+  :demand t
+  :config
+  (evil-set-leader 'normal (kbd "SPC"))
+  (evil-define-key 'normal 'global (kbd "<leader>a") 'ancla-command-map))
 ```
 
 ### Manual
@@ -41,37 +51,33 @@ Clone the repo, then:
 ```elisp
 (add-to-list 'load-path "/path/to/ancla")
 (require 'ancla)
+(evil-set-leader 'normal (kbd "SPC"))
+(evil-define-key 'normal 'global (kbd "<leader>a") 'ancla-command-map)
+```
+
+### Without Evil
+
+Use any prefix you like, for example:
+
+```elisp
 (keymap-global-set "C-c a" 'ancla-command-map)
 ```
 
 ## Usage
 
-With the prefix bound to `C-c a`:
+With the prefix bound to `SPC a`:
 
 | Key           | Command        | What it does                         |
 |---------------|----------------|--------------------------------------|
-| `C-c a a`     | `ancla-add`    | Pin the current file                 |
-| `C-c a 1`…`9` | `ancla-jump-N` | Jump to slot N                       |
-| `C-c a m`     | `ancla-menu`   | Open the editable menu               |
-| `C-c a n`     | `ancla-next`   | Next pin (wraps around)              |
-| `C-c a p`     | `ancla-prev`   | Previous pin (wraps around)          |
-| `C-c a d`     | `ancla-remove` | Unpin the current file               |
-| `C-c a c`     | `ancla-clear`  | Remove all pins of the project       |
+| `SPC a a`     | `ancla-add`    | Pin the current file                 |
+| `SPC a 1`…`9` | `ancla-jump-N` | Jump to slot N                       |
+| `SPC a m`     | `ancla-menu`   | Open the editable menu               |
+| `SPC a n`     | `ancla-next`   | Next pin (wraps around)              |
+| `SPC a p`     | `ancla-prev`   | Previous pin (wraps around)          |
+| `SPC a d`     | `ancla-remove` | Unpin the current file               |
+| `SPC a c`     | `ancla-clear`  | Remove all pins of the project       |
 
-In the menu: `RET` visits the file, `C-c C-c` saves, `C-c C-k` cancels (`q` in Evil normal state).
-
-### Evil / leader keys
-
-```elisp
-(evil-set-leader 'normal (kbd "SPC"))
-(evil-define-key 'normal 'global
-  (kbd "<leader>a") #'ancla-add
-  (kbd "<leader>h") #'ancla-menu
-  (kbd "<leader>1") #'ancla-jump-1
-  (kbd "<leader>2") #'ancla-jump-2
-  (kbd "<leader>3") #'ancla-jump-3
-  (kbd "<leader>4") #'ancla-jump-4)
-```
+In the menu: `RET` visits the file, `q` cancels (Evil normal state), `C-c C-c` saves, `C-c C-k` cancels.
 
 ## Customization
 

@@ -37,13 +37,17 @@
 ;;   press C-c C-c to save.
 ;; - No external dependencies.
 ;;
-;; Quick start:
+;; Quick start (Evil, SPC as leader):
 ;;
-;;   (use-package ancla
-;;     :bind-keymap ("C-c a" . ancla-command-map))
+;;   (evil-set-leader 'normal (kbd "SPC"))
+;;   (evil-define-key 'normal 'global (kbd "<leader>a") 'ancla-command-map)
 ;;
-;; Then: C-c a a pins the current file, C-c a 1..9 jumps to a slot,
-;; C-c a m opens the menu, C-c a n / C-c a p cycle through pins.
+;; Then: SPC a a pins the current file, SPC a 1..9 jumps to a slot,
+;; SPC a m opens the menu, SPC a n / SPC a p cycle through pins.
+;;
+;; Without Evil, bind the map to any prefix, for example:
+;;
+;;   (keymap-global-set "C-c a" 'ancla-command-map)
 
 ;;; Code:
 

@@ -33,9 +33,9 @@
   <text x="564" y="304" font-family="Inter, sans-serif" font-weight="500" font-size="32" fill="#9AA6BD">Pin files per project. Jump instantly.</text>
   <rect x="564" y="344" width="560" height="150" rx="14" fill="#151922" stroke="#252B38"/>
   <g font-family="DejaVu Sans Mono, monospace" font-size="26">
-    <text x="592" y="392"><tspan fill="#5B9BFF">C-c a a</tspan><tspan fill="#6B7590" x="760">ancla-add</tspan></text>
-    <text x="592" y="432"><tspan fill="#7A80E6">C-c a 1</tspan><tspan fill="#6B7590" x="760">ancla-jump-1</tspan></text>
-    <text x="592" y="472"><tspan fill="#8A63D2">C-c a m</tspan><tspan fill="#6B7590" x="760">ancla-menu</tspan></text>
+    <text x="592" y="392"><tspan fill="#5B9BFF">SPC a a</tspan><tspan fill="#6B7590" x="760">ancla-add</tspan></text>
+    <text x="592" y="432"><tspan fill="#7A80E6">SPC a 1</tspan><tspan fill="#6B7590" x="760">ancla-jump-1</tspan></text>
+    <text x="592" y="472"><tspan fill="#8A63D2">SPC a m</tspan><tspan fill="#6B7590" x="760">ancla-menu</tspan></text>
   </g>
   <text x="564" y="548" font-family="Inter, sans-serif" font-weight="600" font-size="22" fill="url(#t)" letter-spacing="3">HARPOON-STYLE NAVIGATION FOR EMACS</text>
 </svg>
