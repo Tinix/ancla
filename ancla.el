@@ -282,17 +282,17 @@ Interactively, N is the prefix argument."
     map)
   "Keymap for `ancla-menu-mode'.")
 
+(declare-function evil-define-key* "evil-core")
+
 (define-derived-mode ancla-menu-mode text-mode "Ancla"
   "Major mode for editing Ancla pins.
 One file per line.  Reorder or delete lines to change the slots.
 
-\\{ancla-menu-mode-map}")
-
-(declare-function evil-define-key* "evil-core")
-(with-eval-after-load 'evil
-  (evil-define-key* 'normal ancla-menu-mode-map
-                    (kbd "RET") #'ancla-menu-visit
-                    "q" #'ancla-menu-cancel))
+\\{ancla-menu-mode-map}"
+  (when (fboundp 'evil-define-key*)
+    (evil-define-key* 'normal ancla-menu-mode-map
+                      (kbd "RET") #'ancla-menu-visit
+                      "q" #'ancla-menu-cancel)))
 
 ;;;###autoload
 (defun ancla-menu ()
