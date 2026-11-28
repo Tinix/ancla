@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14">
+  <rect width="880" height="470" rx="10" fill="#1e2127"/>
+  <rect width="880" height="30" rx="10" fill="#2a2e36"/>
+  <rect y="20" width="880" height="10" fill="#2a2e36"/>
+  <text x="440" y="20" fill="#8b929e" text-anchor="middle" font-size="12">emacs — lib/blog/posts.ex</text>
+  <g fill="#5c6370" text-anchor="end">
+    <text x="38" y="58">1</text><text x="38" y="78">2</text><text x="38" y="98">3</text>
+    <text x="38" y="118">4</text><text x="38" y="138">5</text><text x="38" y="158">6</text>
+    <text x="38" y="178">7</text><text x="38" y="198">8</text>
+  </g>
+  <g xml:space="preserve">
+    <text x="52" y="58"><tspan fill="#c678dd">defmodule</tspan><tspan fill="#e5c07b"> Blog.Posts</tspan><tspan fill="#c678dd"> do</tspan></text>
+    <text x="52" y="78"><tspan fill="#c678dd">  alias</tspan><tspan fill="#e5c07b"> Blog.</tspan><tspan fill="#e5c07b">{Repo, Post}</tspan></text>
+    <text x="52" y="98"> </text>
+    <text x="52" y="118"><tspan fill="#c678dd">  def</tspan><tspan fill="#61afef"> list_posts</tspan><tspan fill="#abb2bf">(opts \\ [])</tspan><tspan fill="#c678dd"> do</tspan></text>
+    <text x="52" y="138"><tspan fill="#e5c07b">    Post</tspan></text>
+    <text x="52" y="158"><tspan fill="#abb2bf">    |&gt; </tspan><tspan fill="#e5c07b">Post</tspan><tspan fill="#abb2bf">.published()</tspan></text>
+    <text x="52" y="178"><tspan fill="#abb2bf">    |&gt; </tspan><tspan fill="#e5c07b">Repo</tspan><tspan fill="#abb2bf">.all(opts)</tspan></text>
+    <text x="52" y="198"><tspan fill="#c678dd">  end</tspan></text>
+  </g>
+  <rect y="214" width="880" height="24" fill="#2c313a"/>
+  <text x="12" y="231" fill="#9da5b4" xml:space="preserve"><tspan fill="#98c379"> N </tspan>  posts.ex     Elixir        Git:main            4:3</text>
+  <rect y="240" width="880" height="24" fill="#323842"/>
+  <text x="12" y="257" fill="#c8ccd4" xml:space="preserve"> Ancla: ~/code/blog/  <tspan fill="#61afef">C-c C-c</tspan> save  <tspan fill="#61afef">C-c C-k</tspan> cancel  <tspan fill="#61afef">RET</tspan> visit</text>
+  <rect x="52" y="270" width="9" height="19" fill="#528bff"/>
+  <g fill="#abb2bf" xml:space="preserve">
+    <text x="52" y="284"><tspan fill="#1e2127">l</tspan>ib/blog/posts.ex</text>
+    <text x="52" y="306">lib/blog_web/live/post_live/index.ex</text>
+    <text x="52" y="328">test/blog/posts_test.exs</text>
+    <text x="52" y="350">config/runtime.exs</text>
+  </g>
+  <g fill="#5c6370" text-anchor="end">
+    <text x="38" y="284">1</text><text x="38" y="306">2</text><text x="38" y="328">3</text><text x="38" y="350">4</text>
+  </g>
+  <rect y="414" width="880" height="24" fill="#3e4451"/>
+  <text x="12" y="431" fill="#d7dae0" xml:space="preserve"><tspan fill="#98c379"> N </tspan>  *ancla*      (Ancla)                           1:0</text>
+</svg>
