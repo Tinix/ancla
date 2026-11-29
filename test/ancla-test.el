@@ -88,6 +88,18 @@ Binds `files' to their names."
       (ancla-jump 1)
       (should (= (point) pos)))))
 
+(ert-deftest ancla-remembers-point-on-exit ()
+  (ancla-test--with-sandbox
+    (ancla-test--pin-all files)
+    (find-file (car files))
+    (goto-char (point-min))
+    (forward-line 2)
+    (let ((pos (point)))
+      (should (memq #'ancla--remember-all-points kill-emacs-hook))
+      (ancla--remember-all-points)
+      (setq ancla--db nil ancla--loaded nil)
+      (should (equal (cdr (assoc (car files) (ancla--pins))) pos)))))
+
 (ert-deftest ancla-menu-reorders ()
   (ancla-test--with-sandbox
     (ancla-test--pin-all files)

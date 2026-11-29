@@ -12,7 +12,7 @@
 
 - **Per-project pins.** Uses the built-in `project.el`, so every project has its own list.
 - **Persistent.** Pins are saved to disk and survive restarts.
-- **Remembers the cursor.** You come back to where you left off in each file.
+- **Remembers the cursor per pin.** Each pin keeps its own position, updated whenever you jump between pins and when Emacs exits. It is similar to the built-in `save-place-mode`, but scoped to your pins and independent of it.
 - **Editable menu.** Reorder or delete lines in a plain buffer, then press `C-c C-c` to save.
 - **Zero dependencies.** Works on Emacs 28.1+, and plays well with Evil.
 

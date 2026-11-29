@@ -87,6 +87,7 @@ KEY is a project root or \"global\".  PINS is a list of (FILE . POINT).")
               (insert-file-contents ancla-data-file)
               (ignore-errors (read (current-buffer))))))
     (add-hook 'kill-buffer-hook #'ancla--remember-point)
+    (add-hook 'kill-emacs-hook #'ancla--remember-all-points)
     (setq ancla--loaded t)))
 
 (defun ancla--save ()
@@ -127,6 +128,13 @@ KEY is a project root or \"global\".  PINS is a list of (FILE . POINT).")
     (unless (eql (cdr cell) (point))
       (setcdr cell (point))
       (ancla--save))))
+
+(defun ancla--remember-all-points ()
+  "Store point for every live buffer visiting a pinned file.
+Runs from `kill-emacs-hook', which does not run `kill-buffer-hook'."
+  (dolist (buf (buffer-list))
+    (with-current-buffer buf
+      (ancla--remember-point))))
 
 (defun ancla--visit (pin)
   "Visit PIN, restoring its position if the file was not already open."
